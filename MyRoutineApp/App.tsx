@@ -1,14 +1,12 @@
 import { StatusBar } from 'expo-status-bar';
-import { Button, StyleSheet, Text, View } from 'react-native';
+import { Button, StyleSheet, Text, View} from 'react-native';
+import CustomButton from './src/CustomButton';
 
 export default function App() {
   return (
     <View style={styles.container}>
       <Text>Open up App.tsx to start working on your app!</Text>
-      <Button
-       title="Presioname"
-       onPress={()=>{}}
-       />
+      <CustomButton/>
       <StatusBar style="auto" />
     </View>
   );
